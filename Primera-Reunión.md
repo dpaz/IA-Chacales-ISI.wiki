@@ -1,0 +1,1 @@
+Hoy día 14 de Noviembre hemos tenido la primera reunión de grupo. La reunión ha consistido en jugar varias partidas al juego de tablero físico de Carcassone y unas primeras ideas de como desarrollar las clases y objetos que contendrá el juego.
