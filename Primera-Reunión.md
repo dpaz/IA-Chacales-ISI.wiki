@@ -1,1 +1,3 @@
 Hoy día 14 de Noviembre hemos tenido la primera reunión de grupo. La reunión ha consistido en jugar varias partidas al juego de tablero físico de Carcassone y unas primeras ideas de como desarrollar las clases y objetos que contendrá el juego.
+El primero que nos hemos fijado, han sido como representar las fichas del Carcassone , para ello tenemos las piezas del Juego Fisico, y por tanto nos hicimos una idea de como realizarlo en la programación, adjuntamos imagen de las piezas:
+![](https://pipk1q.dm2301.livefilestore.com/y2p1l0za6SfGKkGLK7C1mD5L5A3EKhWxgD0ozOxYQ1f-oAZGlxiQKYaa5ZN7F6ESwa8nf2ZLw5a4E9EtAv0yhQGu_IrMlKdJg35VEMAF04RY4k/WP_20141114_18_28_36_Pro.jpg?psid=1)
