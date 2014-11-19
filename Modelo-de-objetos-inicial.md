@@ -8,4 +8,4 @@ La clase juega tiene dos miembros un array de 1 a 5 jugadores y un tablero.
 
 Posteriormente se les añadiran metodos a estas clases para realizar los requisitos a cumplir.
 
-![](http://imgur.com/tXQsNLV)
+![](http://i.imgur.com/tXQsNLV.jpg)
