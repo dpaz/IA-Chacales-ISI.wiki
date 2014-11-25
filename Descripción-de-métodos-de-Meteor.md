@@ -1,0 +1,13 @@
+## Todos nuestros métodos necesitarán como parámetro una id_game que sea la id de la partida a la que se quieran referir.
+
+**nuevaPartida(id_game)**: Crea una nueva partida, devuelve true si se consiguió false si no.
+
+**nuevoJugador(id_game)**: Los jugadores se añaden de uno en 1 y solo se podran meter en partidas ya creadas devuelve true si se consiguió, false si no.
+
+**comenzar(id_game)**: Se comprueba que la partida tiene menos de 5 jugadores entre las IAS y los jugadores reales, se devuelve false si el número excede el máximo. Se devuelve la lista de jugadores si es correcto. Además elige aleatoriamente quién comienza el juego.
+
+**robarFicha(id_game)**: Roba una ficha, si id = id_game es un juego existente, si no devuelve false, si no quedan piezas que extraer devuelve undefined.
+
+**turnoActual(id_game)**: Devuelve el turno en el que se encuentra la partida con id = id_game, si no existe devuelve undefined.
+
+**cambiarTurno(id_game)**: Pasa al siguiente turno de la partida id = id_game, devuelve el turno siguiente y si no existe esa partida devuelve undefined.
