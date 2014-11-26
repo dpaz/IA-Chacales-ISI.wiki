@@ -11,3 +11,5 @@
 **turnoActual(id_game)**: Devuelve el turno en el que se encuentra la partida con id = id_game, si no existe devuelve undefined.
 
 **cambiarTurno(id_game)**: Pasa al siguiente turno de la partida id = id_game, devuelve el turno siguiente y si no existe esa partida devuelve undefined.
+
+**eliminarPartida(id_game)**: Elimina la partida dada por id_game siempre y cuando exista su id.
