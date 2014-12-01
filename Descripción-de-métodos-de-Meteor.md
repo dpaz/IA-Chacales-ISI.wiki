@@ -6,10 +6,12 @@
 
 **comenzar(id_game)**: Se comprueba que la partida tiene menos de 5 jugadores entre las IAS y los jugadores reales, se devuelve false si el número excede el máximo. Se devuelve la lista de jugadores si es correcto. Además elige aleatoriamente quién comienza el juego.
 
-**robarFicha(id_game)**: Roba una ficha, si id = id_game es un juego existente, si no devuelve false, si no quedan piezas que extraer devuelve undefined.
+**robarFicha(id_game)**: Roba una ficha, si id = id_game es un juego existente, si no devuelve false, si no quedan piezas que extraer devuelve undefined.Si todo es valido devuelve un array con la pieza en la primera posicion y otro array con las posibles posiciones donde colocar esa pieza.
 
 **turnoActual(id_game)**: Devuelve el turno en el que se encuentra la partida con id = id_game, si no existe devuelve undefined.
 
 **cambiarTurno(id_game)**: Pasa al siguiente turno de la partida id = id_game, devuelve el turno siguiente y si no existe esa partida devuelve undefined.
 
 **eliminarPartida(id_game)**: Elimina la partida dada por id_game siempre y cuando exista su id.
+
+**colocarPieza(id_game,pieza,posicion,giros)**: Coloca una pieza en la posicion dada, siendo posicion un array con coordenadas x e y([x,y]), con el numero de giros indicado(giros en las agujas del reloj). Devuelve true si se consigue, undefined. 
