@@ -4,7 +4,7 @@
 
 **comenzar(id_game,arrayJugadores,nIAs)**: Se comprueba que la partida tiene menos de 5 jugadores entre las IAS y los jugadores reales, se devuelve false si el número excede el máximo. Se devuelve la lista de jugadores si es correcto. Además elige aleatoriamente quién comienza el juego.
 
-**robarFicha(id_game)**: Roba una ficha, si id = id_game es un juego existente, si no devuelve false, si no quedan piezas que extraer devuelve undefined.Si todo es valido devuelve un array con la pieza en la primera posicion y otro array con las posibles posiciones donde colocar esa pieza.
+**robarFicha(id_game)**: Roba una ficha, si id = id_game es un juego existente, si no devuelve false, si no quedan piezas que extraer devuelve undefined.Si todo es valido devuelve un array con la pieza en la primera posicion y las demás posiciones del array, son arrays con las posiciones donde podemos colocar la pieza, cada array corresponde a un giro. [pieza,posiciones(giro=0),posiciones(giro=1),posciones(giro2),posiciones(giro3)].
 
 **turnoActual(id_game)**: Devuelve el turno en el que se encuentra la partida con id = id_game, si no existe devuelve undefined.
 
