@@ -2,9 +2,7 @@
 
 **nuevaPartida(id_game)**: Crea una nueva partida, devuelve true si se consiguió false si no.
 
-**nuevoJugador(id_game)**: Los jugadores se añaden de uno en 1 y solo se podran meter en partidas ya creadas devuelve true si se consiguió, false si no.
-
-**comenzar(id_game)**: Se comprueba que la partida tiene menos de 5 jugadores entre las IAS y los jugadores reales, se devuelve false si el número excede el máximo. Se devuelve la lista de jugadores si es correcto. Además elige aleatoriamente quién comienza el juego.
+**comenzar(id_game,arrayJugadores,nIAs)**: Se comprueba que la partida tiene menos de 5 jugadores entre las IAS y los jugadores reales, se devuelve false si el número excede el máximo. Se devuelve la lista de jugadores si es correcto. Además elige aleatoriamente quién comienza el juego.
 
 **robarFicha(id_game)**: Roba una ficha, si id = id_game es un juego existente, si no devuelve false, si no quedan piezas que extraer devuelve undefined.Si todo es valido devuelve un array con la pieza en la primera posicion y otro array con las posibles posiciones donde colocar esa pieza.
 
