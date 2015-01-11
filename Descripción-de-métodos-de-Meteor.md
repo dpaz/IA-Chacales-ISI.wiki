@@ -12,5 +12,5 @@
 
 **eliminarPartida(id_game)**: Elimina la partida dada por id_game siempre y cuando exista su id.
 
-**colocarPieza(id_game,pieza,posicion,giros)**: Coloca una pieza en la posicion dada, siendo posicion un array con coordenadas x e y([x,y]), con el numero de giros indicado(giros antihorarios). Devuelve 0 si no se consigue poner, y si se puede, devolvemos una array con las posibles posiciones de los seguidores. Si la partida no existe devolvemos undefined
+**colocarPieza(id_game,pieza,posicion,giros,id_jugador)**: Coloca una pieza en la posicion dada, siendo posicion un array con coordenadas x e y([x,y]), con el numero de giros indicado(giros antihorarios). Devuelve 0 si no se consigue poner, y si se puede, devolvemos una array con las posibles posiciones de los seguidores. Si la partida no existe devolvemos undefined
 **JugadorArtificial(id_game,id_jugador)**: Llama a la función en la que la IA Juega por si sola buscando los mejores movientos para colocar fichas. Devuelve Un Array de 7 Datos en el cual se detallan en una pagina de la wiki lo que vale cada valor.
